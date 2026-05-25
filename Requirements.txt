@@ -1,0 +1,9 @@
+aiohttp
+requests
+beautifulsoup4
+dnspython
+python-whois
+playwright
+colorama
+rich
+python-dotenv
